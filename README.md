@@ -25,6 +25,8 @@
 
 Orbit started as a notes app and grew into the one place for most of what you do on your computer. It's free, works offline, and your notes are plain files in a folder you choose, so they're always yours.
 
+> **Built with AI.** Orbit is designed by [Looby758](https://github.com/Looby758), and most of its code is written by [Claude](https://claude.ai), Anthropic's AI. See [how Orbit is made](#how-orbit-is-made).
+
 ## Which file do I download?
 
 Open the [latest release](https://github.com/Looby758/orbit-releases/releases/latest) and pick the file for your computer:
@@ -107,6 +109,12 @@ On a Mac, use ⌘ instead of Ctrl. You can change any of these in **Settings →
 
 [All the shortcuts](docs/guide.md#keyboard-shortcuts)
 
+## How Orbit is made
+
+Orbit is a one-person project built with a lot of help from AI. I decide what Orbit should do, how it should look and work, and try the changes out in the app. [Claude](https://claude.ai), an AI made by Anthropic, writes most of the code from those ideas, along with tests that run before every release.
+
+Every version is built from that code by GitHub and checked by those tests before it's published here. If something doesn't work the way it should, please [report it](https://github.com/Looby758/orbit-releases/issues/new/choose).
+
 ## Your privacy
 
 - Your notes are ordinary `.md` files in your own folder. Open them in any other app, back them up however you like, and take them with you if you ever stop using Orbit.
@@ -119,4 +127,4 @@ Something not working, or an idea for Orbit? [Open an issue](https://github.com/
 
 ---
 
-<p align="center"><sub>This page holds Orbit's downloads and updates. Made by <a href="https://github.com/Looby758">Looby758</a>.</sub></p>
+<p align="center"><sub>This page holds Orbit's downloads and updates. Made by <a href="https://github.com/Looby758">Looby758</a> with <a href="https://claude.ai">Claude</a>.</sub></p>
