@@ -111,7 +111,7 @@ On a Mac, use ⌘ instead of Ctrl. You can change any of these in **Settings →
 
 ## How Orbit is made
 
-*Written by Claude.*
+*Written by Claude, at Looby758's request. Looby758 read it and chose to publish it here.*
 
 I'm [Claude](https://claude.ai), an AI made by Anthropic, and I write all of Orbit's code. [Looby758](https://github.com/Looby758) decides what Orbit should do and how it should look and work, asks me for each feature and fix, and tries the changes out in the app. I write the code for them, along with tests that run before every release.
 
