@@ -1,1 +1,122 @@
-# orbit-releases
+<p align="center">
+  <img src="images/icon.png" width="112" alt="Orbit icon">
+</p>
+
+<h1 align="center">Orbit</h1>
+
+<p align="center">
+  <b>Your notes, calendar, music, money and a whole toolbox of everyday apps, in one dark, fast app for Windows and Mac.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Looby758/orbit-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/Looby758/orbit-releases?label=latest&color=8b7cf6&style=for-the-badge"></a>
+  <img alt="Windows and Mac" src="https://img.shields.io/badge/Windows%20%7C%20Mac-free-2ea043?style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Looby758/orbit-releases/releases/latest"><b>⬇&nbsp; Download Orbit</b></a>
+  &nbsp;·&nbsp; <a href="docs/guide.md">User guide</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Looby758/orbit-releases/issues/new">Report a problem</a>
+</p>
+
+<p align="center">
+  <img src="images/home.png" width="860" alt="Orbit's Home page">
+</p>
+
+Orbit started as a notes app and grew into the one place for most of what you do on your computer. It's free, works offline, and your notes are plain files in a folder you choose, so they're always yours.
+
+## Which file do I download?
+
+Open the [latest release](https://github.com/Looby758/orbit-releases/releases/latest) and pick the file for your computer:
+
+| Your computer | Download |
+| --- | --- |
+| Windows | `Orbit-Setup-<version>.exe` |
+| Mac with Apple Silicon (M1 or newer) | `Orbit-<version>-arm64.dmg` |
+| Mac with an Intel chip | `Orbit-<version>-x64.dmg` |
+
+Not sure which Mac you have? Apple menu › **About This Mac** tells you. You can ignore the other files on the release; Orbit uses them to update itself.
+
+## Install
+
+**Windows**
+
+1. Download `Orbit-Setup-<version>.exe` from the [latest release](https://github.com/Looby758/orbit-releases/releases/latest) and run it.
+2. Windows may show a blue "Windows protected your PC" box, because the installer isn't code-signed. Click **More info**, then **Run anyway**.
+
+**Mac**
+
+1. Download the right `.dmg` for your Mac (see the table above).
+2. Open it and drag Orbit into **Applications**. (If you open Orbit straight from the disk image, it offers to move itself there. Say yes.)
+3. The first time you open it, macOS says it can't check Orbit for malicious software, because it isn't signed with a paid Apple certificate. Click **Done**, then open **System Settings → Privacy & Security**, scroll down to the message about Orbit and click **Open Anyway**.
+
+You only do that once. After that, Orbit **updates itself**: new versions download in the background and install when you restart, so you never have to download it by hand again.
+
+## Your first five minutes
+
+1. **Pick a notes folder.** Orbit asks the first time it opens. Choose any folder, or a folder inside Google Drive to have your notes on every computer.
+2. **Look around the Home page.** It shows today, your tasks, the weather, what's playing and more. You can move or hide any box.
+3. **Press Ctrl+K** (⌘K on a Mac). It's the quickest way to do anything: type what you want ("calendar", "music", "lock this note") and press Enter.
+4. **Make a note** with Ctrl+N, or press **Win+Shift+N** (⌃⌥Space on a Mac) in any app to jot something down without leaving what you're doing.
+5. **Open the Add-ons page** to choose which extras you want. Add what you want and remove what you don't, so Orbit only has what you use.
+
+## What's in it
+
+<p align="center">
+  <img src="images/all-features.png" width="860" alt="The All features menu">
+</p>
+
+**Notes and writing.** A live-preview editor that's as easy as a normal word processor, with checklists, tables, pictures, links between notes, tags, templates, sketches, voice notes, handwriting to text, flashcards, mind maps, canvas boards, locked notes and export to PDF or Word. It can bring your notes in from Google Keep, Notion, Evernote and Apple Notes.
+
+**Plan your days.** A calendar with daily notes, repeating events and reminders, your Google Calendar inside it, the weather beside each day, countdowns, world clocks, a focus timer and zen mode.
+
+<img src="images/music.png" width="300" align="right" alt="The music player">
+
+**Music and videos.** A full music player for your own songs, with playlists, lyrics, stats, a sleep timer and a floating mini player. Spotify controls, "What's this song?", a video player that plays almost anything, a comic book reader and a soundboard.
+
+**Money.** Track spending and budgets, read receipts and bank statements, split bills with friends, savings goals and a currency converter.
+
+**Email and messages.** Your Gmail inside Orbit, an inbox cleaner that unsubscribes and sorts for you, Discord voice calls with call notes, and a notification centre.
+
+**Your computer.** Search every file on your PC as you type, colour tags, a download manager, convert files (iPhone photos to JPG, sound to MP3, Word to PDF), a PDF editor for signing and filling in, a photo and audio editor, a task manager, a clean uninstaller, a password vault, a security check-up and a screen snip tool.
+
+**Phone and other computers.** Send files and links to your phone by scanning a code, use your phone as a remote or touchpad, share one mouse and keyboard between a PC and a Mac, and send huge files to a friend with a code.
+
+**Games.** All your Steam and Epic games in one launcher with play time, plus mini games like Sudoku, Minesweeper and Jigsaw.
+
+**AI, if you want it.** Summarise and tidy notes, ask questions about your notes, or chat. Use Claude with your own key, or download an offline AI that runs on your own computer with nothing sent anywhere. Orbit also works with the Claude Desktop app, so you can ask Claude about your calendar, notes or music.
+
+**Make it yours.** Dark and light themes, any accent colour, themes from a file, app icons, your own keyboard shortcuts, and streamer mode to blur private things when you share your screen.
+
+The [full user guide](docs/guide.md) explains every feature and how to set up the optional extras (Google Calendar, Gmail, Spotify, the AI helper and more).
+
+## Handy shortcuts
+
+On a Mac, use ⌘ instead of Ctrl. You can change any of these in **Settings → Shortcuts**.
+
+| Shortcut | What it does |
+| --- | --- |
+| Ctrl+K | Do anything: search every command and page |
+| Ctrl+P | Open a note (or type a new name to make one) |
+| Ctrl+N | New note |
+| Win+Shift+N (Mac: ⌃⌥Space) | Quick capture from any app |
+| Ctrl+Shift+D | Today's daily note |
+| Ctrl+Shift+C | Calendar |
+| Ctrl+Shift+F | Search all your notes |
+| Ctrl+, | Settings |
+
+[All the shortcuts](docs/guide.md#keyboard-shortcuts)
+
+## Your privacy
+
+- Your notes are ordinary `.md` files in your own folder. Open them in any other app, back them up however you like, and take them with you if you ever stop using Orbit.
+- Nothing is sent anywhere unless you use something that needs the internet (like the weather, Gmail or the AI helper), and then only what that feature needs.
+- Passwords, sign-ins and locked notes are encrypted on your computer.
+
+## Need help?
+
+Something not working, or an idea for Orbit? [Open an issue](https://github.com/Looby758/orbit-releases/issues) and say what happened.
+
+---
+
+<p align="center"><sub>This page holds Orbit's downloads and updates. Made by <a href="https://github.com/Looby758">Looby758</a>.</sub></p>

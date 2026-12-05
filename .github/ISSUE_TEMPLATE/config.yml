@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: User guide
+    url: https://github.com/Looby758/orbit-releases/blob/main/docs/guide.md
+    about: How every feature works.

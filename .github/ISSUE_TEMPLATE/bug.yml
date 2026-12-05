@@ -1,0 +1,23 @@
+name: Something's not working
+description: Tell us about a problem with Orbit
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Orbit version
+      description: Settings › About shows it.
+      placeholder: "1.17.3"
+  - type: dropdown
+    attributes:
+      label: Computer
+      options: [Windows, Mac (Apple Silicon), Mac (Intel)]
+  - type: textarea
+    attributes:
+      label: Screenshots
+      description: Drag pictures in here if they help. Blur anything private first.
