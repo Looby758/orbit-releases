@@ -11,7 +11,6 @@
 <p align="center">
   <a href="https://github.com/Looby758/orbit-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/Looby758/orbit-releases?label=latest&color=8b7cf6&style=for-the-badge"></a>
   <img alt="Windows and Mac" src="https://img.shields.io/badge/Windows%20%7C%20Mac-free-2ea043?style=for-the-badge">
-  <a href="https://github.com/Looby758/orbit-releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Looby758/orbit-releases/total?color=555&style=for-the-badge"></a>
 </p>
 
 <p align="center">
@@ -47,7 +46,7 @@ Not sure which Mac you have? Apple menu › **About This Mac** tells you. You ca
 
 **Mac**
 
-1. Download `Orbit-<version>-arm64.dmg` if your Mac has Apple Silicon (M1 or newer), or `Orbit-<version>-x64.dmg` for an older Intel Mac. Not sure? Apple menu → **About This Mac** tells you.
+1. Download the right `.dmg` for your Mac (see the table above).
 2. Open it and drag Orbit into **Applications**. (If you open Orbit straight from the disk image, it offers to move itself there. Say yes.)
 3. The first time you open it, macOS says it can't check Orbit for malicious software, because it isn't signed with a paid Apple certificate. Click **Done**, then open **System Settings → Privacy & Security**, scroll down to the message about Orbit and click **Open Anyway**.
 
