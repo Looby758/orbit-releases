@@ -27,6 +27,17 @@ Orbit started as a notes app and grew into the one place for most of what you do
 
 > **Built with AI.** Orbit is designed by [Looby758](https://github.com/Looby758), and all of its code is written by [Claude](https://claude.ai), Anthropic's AI. See [how Orbit is made](#how-orbit-is-made).
 
+## New in 1.19
+
+- **Make your own AI helpers.** Give each one a name, your instructions and the Orbit tools it may use. They ask before they change anything.
+- **Lock any file.** Pictures, videos and other files can be locked with your notes password, right from the sidebar.
+- **Windows Hello and Touch ID.** Unlock passwords, locked notes and 2FA codes with your face, fingerprint or PIN.
+- **Cloud drives.** Google Drive, OneDrive and Dropbox in the Files tab.
+- **Best game settings.** One click for the most FPS or the best looks.
+- **Everything is easier to find.** Dozens of separate tools now live together on clear pages: AI, Devices, Messages, Apps and Capture, with more tools as tabs inside Calendar, Music, Email and Games.
+
+See the [full release notes](https://github.com/Looby758/orbit-releases/releases/latest).
+
 ## Which file do I download?
 
 Open the [latest release](https://github.com/Looby758/orbit-releases/releases/latest) and pick the file for your computer:
@@ -68,25 +79,29 @@ You only do that once. After that, Orbit **updates itself**: new versions downlo
   <img src="images/all-features.png" width="860" alt="The All features menu">
 </p>
 
-**Notes and writing.** A live-preview editor that's as easy as a normal word processor, with checklists, tables, pictures, links between notes, tags, templates, sketches, voice notes, handwriting to text, flashcards, mind maps, canvas boards, locked notes and export to PDF or Word. It can bring your notes in from Google Keep, Notion, Evernote and Apple Notes.
+**Notes and writing.** A live-preview editor that's as easy as a normal word processor, with checklists, tables, pictures, links between notes, tags, templates, sketches, voice notes, handwriting to text, flashcards, mind maps, canvas boards, locked notes and files, and export to PDF or Word. It can bring your notes in from Google Keep, Notion, Evernote and Apple Notes.
 
 **Plan your days.** A calendar with daily notes, repeating events and reminders, your Google Calendar inside it, the weather beside each day, countdowns, world clocks, a focus timer and zen mode.
 
-<img src="images/music.png" width="300" align="right" alt="The music player">
-
-**Music and videos.** A full music player for your own songs, with playlists, lyrics, stats, a sleep timer and a floating mini player. Spotify controls, "What's this song?", a video player that plays almost anything, a comic book reader and a soundboard.
+**Music and videos.** A full music player for your own songs, with playlists, lyrics, stats, internet radio, a sleep timer and a floating mini player. Spotify controls, "What's this song?", a video player that plays almost anything, a comic book reader and a soundboard.
 
 **Money.** Track spending and budgets, read receipts and bank statements, split bills with friends, savings goals and a currency converter.
 
-**Email and messages.** Your Gmail inside Orbit, an inbox cleaner that unsubscribes and sorts for you, Discord voice calls with call notes, and a notification centre.
+**Email and messages.** Your Gmail inside Orbit, with an inbox cleaner that unsubscribes and sorts for you, an account finder and Free up Google storage as tabs. One Messages inbox holds your chats, notifications and Discord voice calls with call notes.
 
-**Your computer.** Search every file on your PC as you type, colour tags, a download manager, convert files (iPhone photos to JPG, sound to MP3, Word to PDF), a PDF editor for signing and filling in, a photo and audio editor, a task manager, a clean uninstaller, a password vault, a security check-up and a screen snip tool.
+**Your computer.** Search every file on your PC as you type, Google Drive, OneDrive and Dropbox in the Files tab, colour tags and right-click tidy-ups, a download manager, convert files (iPhone photos to JPG, sound to MP3, Word to PDF), a PDF editor for signing and filling in, a photo and audio editor, an Apps page with a task manager and a clean uninstaller, a password vault you can unlock with Windows Hello or Touch ID, a security check-up and a Capture page for screenshots and recordings.
 
-**Phone and other computers.** Send files and links to your phone by scanning a code, use your phone as a remote or touchpad, share one mouse and keyboard between a PC and a Mac, and send huge files to a friend with a code.
+**Phone and other computers.** One Devices page for all of it. Send files and links to your phone by scanning a code, use your phone as a remote or touchpad, share one mouse and keyboard between a PC and a Mac, and send huge files to a friend with a code.
 
-**Games.** All your Steam and Epic games in one launcher with play time, plus mini games like Sudoku, Minesweeper and Jigsaw.
+**Games.** All your Steam and Epic games in one launcher with play time, the best settings for each game (most FPS or best looks), DLSS and refund window, plus mini games like Sudoku, Minesweeper and Jigsaw.
 
-**AI, if you want it.** Summarise and tidy notes, ask questions about your notes, or chat. Use Claude with your own key, or download an offline AI that runs on your own computer with nothing sent anywhere. Orbit also works with the Claude Desktop app, so you can ask Claude about your calendar, notes or music.
+**AI, if you want it.** Everything AI is on one AI page: chat, or ask about your notes, your files or the web. Make your own AI helpers with their own instructions and tools. Use Claude with your own key, or download an offline AI that runs on your own computer with nothing sent anywhere. Orbit also works with the Claude Desktop app, so you can ask Claude about your calendar, notes or music.
+
+<p align="center">
+  <img src="images/ai.png" width="425" alt="The AI page">
+  &nbsp;
+  <img src="images/music.png" width="425" alt="The music player">
+</p>
 
 **Make it yours.** Dark and light themes, any accent colour, themes from a file, app icons, your own keyboard shortcuts, and streamer mode to blur private things when you share your screen.
 
