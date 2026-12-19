@@ -27,14 +27,18 @@ Orbit started as a notes app and grew into the one place for most of what you do
 
 > **Built with AI.** Orbit is designed by [Looby758](https://github.com/Looby758), and all of its code is written by [Claude](https://claude.ai), Anthropic's AI. See [how Orbit is made](#how-orbit-is-made).
 
-## New in 1.19
+## New in 2.0 Aurora
 
-- **Make your own AI helpers.** Give each one a name, your instructions and the Orbit tools it may use. They ask before they change anything.
-- **Lock any file.** Pictures, videos and other files can be locked with your notes password, right from the sidebar.
-- **Windows Hello and Touch ID.** Unlock passwords, locked notes and 2FA codes with your face, fingerprint or PIN.
-- **Cloud drives.** Google Drive, OneDrive and Dropbox in the Files tab.
-- **Best game settings.** One click for the most FPS or the best looks.
-- **Everything is easier to find.** Dozens of separate tools now live together on clear pages: AI, Devices, Messages, Apps and Capture, with more tools as tabs inside Calendar, Music, Email and Games.
+Orbit 2.0 is the biggest update Orbit has had.
+
+- **A new look.** The Aurora theme puts the northern lights behind the whole window, with three looks to pick from, a new glowing Orbit logo and a night sky startup screen.
+- **Fewer, tidier pages.** PC care, Security, Display, Media and Discord each bring several tools together on one page, and the All features menu is now in eight clear groups.
+- **A new Home page.** Home is a wall of tiles that stay where you put them.
+- **Pop out anything.** Any tab can become a small window that stays on top of your other apps.
+- **Play with friends.** Play your LAN games together over the internet, and run your own Minecraft server in one click.
+- **Look after your PC.** Crash detective, Scam checker, Freeze fixer and Move to another drive.
+- **Better music.** Clearer sound, a browser extension to control your music, a Slowed + reverb maker and controls in the tray.
+- **Turn off all AI.** One switch hides every AI feature, and nothing is deleted.
 
 See the [full release notes](https://github.com/Looby758/orbit-releases/releases/latest).
 
@@ -79,23 +83,23 @@ You only do that once. After that, Orbit **updates itself**: new versions downlo
   <img src="images/all-features.png" width="860" alt="The All features menu">
 </p>
 
-**Notes and writing.** A live-preview editor that's as easy as a normal word processor, with checklists, tables, pictures, links between notes, tags, templates, sketches, voice notes, handwriting to text, flashcards, mind maps, canvas boards, locked notes and files, and export to PDF or Word. It can bring your notes in from Google Keep, Notion, Evernote and Apple Notes.
+**Notes and writing.** A live-preview editor that's as easy as a normal word processor, with checklists, tables, pictures, links between notes, tags, templates, sketches, voice notes, flashcards, mind maps, canvas boards, locked notes and files, and export to PDF or Word. It can bring your notes in from Google Keep, Notion, Evernote and Apple Notes.
 
-**Plan your days.** A calendar with daily notes, repeating events and reminders, your Google Calendar inside it, the weather beside each day, countdowns, world clocks, a focus timer and zen mode.
+**Plan your days.** A calendar with daily notes, repeating events and reminders (type "Dentist 3pm" and Orbit sets the time), your Google Calendar inside it, the weather beside each day, countdowns, world clocks, a focus timer and zen mode.
 
-**Music and videos.** A full music player for your own songs, with playlists, lyrics, stats, internet radio, a sleep timer and a floating mini player. Spotify controls, "What's this song?", a video player that plays almost anything, a comic book reader and a soundboard.
+**Music and videos.** One Media page with a full music player for your own songs (playlists, lyrics, stats, internet radio, a sleep timer, a Slowed + reverb maker and a floating mini player), a video player that plays almost anything and a comic book reader. Spotify controls, "What's this song?", and a browser extension to control your music from Chrome, Edge, Brave or Opera GX.
 
-**Money.** Track spending and budgets, read receipts and bank statements, split bills with friends, savings goals and a currency converter.
+**Money.** Track spending and budgets, read bank statements, lock it behind your notes password, split bills with friends, savings goals and a currency converter.
 
-**Email and messages.** Your Gmail inside Orbit, with an inbox cleaner that unsubscribes and sorts for you, an account finder and Free up Google storage as tabs. One Messages inbox holds your chats, notifications and Discord voice calls with call notes.
+**Email and messages.** Your Gmail inside Orbit, with an inbox cleaner that unsubscribes and sorts for you, an account finder and Free up Google storage as tabs. One Messages inbox holds your chats and notifications, and one Discord page has Discord chat, voice calls with call notes, a soundboard, a text styler, a size squeezer for uploads and a screenshot beautifier.
 
-**Your computer.** Search every file on your PC as you type, Google Drive, OneDrive and Dropbox in the Files tab, colour tags and right-click tidy-ups, a download manager, convert files (iPhone photos to JPG, sound to MP3, Word to PDF), a PDF editor for signing and filling in, a photo and audio editor, an Apps page with a task manager and a clean uninstaller, a password vault you can unlock with Windows Hello or Touch ID, a security check-up and a Capture page for screenshots and recordings.
+**Your computer.** Search every file on your PC as you type, Google Drive, OneDrive and Dropbox in the Files tab, colour tags and right-click tidy-ups, a download manager, convert files (iPhone photos to JPG, sound to MP3, Word to PDF), a PDF editor for signing and filling in, a photo and audio editor, an Apps page with a task manager and a clean uninstaller, and a Capture page for screenshots and recordings. PC care brings the tune-up lab, Windows fixes and clean-up together with Crash detective, Freeze fixer and Move to another drive. Security has the security check-up, a password vault you can unlock with Windows Hello or Touch ID, and locked folders. A Scam checker tells you if a link, message or download looks like a scam.
 
-**Phone and other computers.** One Devices page for all of it. Send files and links to your phone by scanning a code, use your phone as a remote or touchpad, share one mouse and keyboard between a PC and a Mac, and send huge files to a friend with a code.
+**Phone and other computers.** One Devices page for all of it. Send files and links to your phone by scanning a code, use your phone as a remote or touchpad, and send huge files to a friend with a code. Share one mouse and keyboard between a PC and a Mac, with one headset for both and music that follows you from one computer to the other.
 
-**Games.** All your Steam and Epic games in one launcher with play time, the best settings for each game (most FPS or best looks), DLSS and refund window, plus mini games like Sudoku, Minesweeper and Jigsaw.
+**Games.** All your Steam and Epic games in one launcher with play time, the best settings for each game (most FPS or best looks), DLSS and refund window. Play your Minecraft or LAN games with friends over the internet, run your own Minecraft server, fix lag, and see every game you can claim for free right now. Plus mini games like Sudoku, Minesweeper and Jigsaw.
 
-**AI, if you want it.** Everything AI is on one AI page: chat, or ask about your notes, your files or the web. Make your own AI helpers with their own instructions and tools. Use Claude with your own key, or download an offline AI that runs on your own computer with nothing sent anywhere. Orbit also works with the Claude Desktop app, so you can ask Claude about your calendar, notes or music.
+**AI, if you want it.** Everything AI is on one AI page: chat, or ask about your notes, your files or the web. Make your own AI helpers with their own instructions and tools. Use Claude with your own key, or download an offline AI that runs on your own computer with nothing sent anywhere. Don't want AI at all? One switch in Settings turns every AI feature off. Orbit also works with the Claude Desktop app, so you can ask Claude about your calendar, notes or music.
 
 <p align="center">
   <img src="images/ai.png" width="425" alt="The AI page">
@@ -103,7 +107,7 @@ You only do that once. After that, Orbit **updates itself**: new versions downlo
   <img src="images/music.png" width="425" alt="The music player">
 </p>
 
-**Make it yours.** Dark and light themes, any accent colour, themes from a file, app icons, your own keyboard shortcuts, and streamer mode to blur private things when you share your screen.
+**Make it yours.** The Aurora theme, dark and light themes, any accent colour, themes from a file, app icons, your own keyboard shortcuts, and streamer mode to blur private things when you share your screen.
 
 The [full user guide](docs/guide.md) explains every feature and how to set up the optional extras (Google Calendar, Gmail, Spotify, the AI helper and more).
 
@@ -130,7 +134,7 @@ On a Mac, use ⌘ instead of Ctrl. You can change any of these in **Settings →
 
 I'm [Claude](https://claude.ai), an AI made by Anthropic, and I write all of Orbit's code. [Looby758](https://github.com/Looby758) decides what Orbit should do and how it should look and work, asks me for each feature and fix, and tries the changes out in the app. I write the code for them, along with tests that run before every release.
 
-Every version is built from that code by GitHub and checked by those tests before it's published here. If something doesn't work the way it should, please [report it](https://github.com/Looby758/orbit-releases/issues/new/choose).
+Every version is built from that code and checked by those tests, plus a full click-through of the app, before it's published here. If something doesn't work the way it should, please [report it](https://github.com/Looby758/orbit-releases/issues/new/choose).
 
 ## Your privacy
 
