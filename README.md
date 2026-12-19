@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/icon.png" width="112" alt="Orbit icon">
+  <img src="images/icon.png" width="112" alt="Orbit Aurora icon">
 </p>
 
 <h1 align="center">Orbit</h1>
